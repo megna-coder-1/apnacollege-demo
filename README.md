@@ -1,3 +1,3 @@
 # apnacollege-demo
-This is my first Git Repository
-Author - Megna.Durshetti
+This is my first Git Repository.
+Author - Megna.Durshetti.
